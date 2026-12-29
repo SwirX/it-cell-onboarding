@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560" role="img" aria-labelledby="t d">
+  <title id="t">Illustrative VS Code Source Control review</title><desc id="d">A simplified editor with Source Control selected, one changed file, and a diff with one added line.</desc>
+  <rect width="1120" height="560" rx="24" fill="#e8e9e4"/>
+  <rect x="32" y="28" width="1056" height="504" rx="16" fill="#fbfbf8" stroke="#cfd4cc"/>
+  <rect x="32" y="28" width="1056" height="42" rx="16" fill="#303a39"/><path d="M32 54v16h1056V54" fill="#303a39"/>
+  <circle cx="57" cy="49" r="6" fill="#cb8164"/><circle cx="78" cy="49" r="6" fill="#d5ac6b"/><circle cx="99" cy="49" r="6" fill="#8ea98b"/>
+  <text x="560" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#e8eee9">robotics-ops · VS Code Source Control walkthrough</text>
+  <rect x="32" y="70" width="62" height="462" fill="#35413e"/>
+  <text x="63" y="120" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#c5d0c9">▤</text><rect x="32" y="145" width="62" height="50" fill="#485651"/><text x="63" y="178" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#e9b587">⑂</text>
+  <rect x="94" y="70" width="330" height="462" fill="#f1f2ee"/><text x="120" y="111" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#273532">SOURCE CONTROL</text><text x="120" y="155" font-family="Arial,sans-serif" font-size="14" fill="#66716c">Changes · 1</text>
+  <rect x="114" y="176" width="290" height="46" rx="8" fill="#fff" stroke="#d9ddd5"/><text x="136" y="205" font-family="Arial,sans-serif" font-size="14" fill="#273532">M  status-note.txt</text><text x="380" y="205" font-family="Arial,sans-serif" font-size="19" fill="#a14f30">+</text>
+  <rect x="114" y="246" width="290" height="82" rx="8" fill="#fff" stroke="#d9ddd5"/><text x="132" y="273" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#a14f30">COMMIT MESSAGE</text><text x="132" y="302" font-family="Arial,sans-serif" font-size="14" fill="#87918a">docs: add demo checks</text>
+  <rect x="114" y="344" width="290" height="40" rx="8" fill="#273532"/><text x="259" y="369" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#f7f6f1">Commit</text>
+  <rect x="424" y="70" width="664" height="462" fill="#fbfbf8"/><text x="454" y="112" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#273532">status-note.txt · Working Tree</text><text x="454" y="145" font-family="Arial,sans-serif" font-size="13" fill="#66716c">Review the changed line before staging.</text>
+  <rect x="446" y="169" width="620" height="50" rx="6" fill="#e5f0e7"/><text x="470" y="200" font-family="monospace" font-size="15" fill="#386449">+ Check the emergency stop before a demo.</text>
+  <text x="454" y="258" font-family="Arial,sans-serif" font-size="14" fill="#66716c">One file changed · click + beside that file to stage only it.</text>
+  <path d="M428 193h-20" stroke="#a14f30" stroke-width="2"/><circle cx="399" cy="193" r="13" fill="#a14f30"/><text x="399" y="198" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">1</text>
+  <rect x="454" y="438" width="590" height="58" rx="10" fill="#f4f2ec"/><text x="476" y="463" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#a14f30">THIS IS AN ILLUSTRATION</text><text x="476" y="484" font-family="Arial,sans-serif" font-size="13" fill="#66716c">Labels vary by editor version; the review flow stays the same.</text>
+</svg>

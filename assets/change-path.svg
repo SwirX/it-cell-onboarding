@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+  <title id="title">The path of a team code change</title>
+  <desc id="desc">Four stages: edit files locally, choose changes to stage, save a commit, and share it for review.</desc>
+  <rect width="1120" height="300" rx="26" fill="#f4f2ec"/>
+  <text x="48" y="54" fill="#273532" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="2">A CHANGE YOU CAN FOLLOW</text>
+  <g font-family="Arial,sans-serif">
+    <g transform="translate(50 88)"><rect width="210" height="148" rx="18" fill="#fff" stroke="#d9ddd5"/><text x="22" y="38" fill="#a14f30" font-size="13" font-weight="700">01 · WORKING TREE</text><text x="22" y="76" fill="#273532" font-size="20" font-weight="700">Edit a file</text><text x="22" y="106" fill="#66716c" font-size="14">Your local workspace</text><text x="22" y="128" fill="#66716c" font-size="14">is where you begin.</text></g>
+    <g transform="translate(330 88)"><rect width="210" height="148" rx="18" fill="#fff" stroke="#d9ddd5"/><text x="22" y="38" fill="#a14f30" font-size="13" font-weight="700">02 · STAGING</text><text x="22" y="76" fill="#273532" font-size="20" font-weight="700">Choose the change</text><text x="22" y="106" fill="#66716c" font-size="14">Review what changed;</text><text x="22" y="128" fill="#66716c" font-size="14">stage only what belongs.</text></g>
+    <g transform="translate(610 88)"><rect width="210" height="148" rx="18" fill="#fff" stroke="#d9ddd5"/><text x="22" y="38" fill="#a14f30" font-size="13" font-weight="700">03 · COMMIT</text><text x="22" y="76" fill="#273532" font-size="20" font-weight="700">Save a checkpoint</text><text x="22" y="106" fill="#66716c" font-size="14">A message explains</text><text x="22" y="128" fill="#66716c" font-size="14">why this change exists.</text></g>
+    <g transform="translate(890 88)"><rect width="180" height="148" rx="18" fill="#273532"/><text x="22" y="38" fill="#e9b587" font-size="13" font-weight="700">04 · SHARE</text><text x="22" y="76" fill="#f7f6f1" font-size="20" font-weight="700">Review together</text><text x="22" y="106" fill="#c2ccc5" font-size="14">Push, then open</text><text x="22" y="128" fill="#c2ccc5" font-size="14">a pull request.</text></g>
+    <path d="M274 160h35m-8-8 8 8-8 8M554 160h35m-8-8 8 8-8 8M834 160h35m-8-8 8 8-8 8" fill="none" stroke="#a14f30" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="50" y="270" fill="#66716c" font-family="Arial,sans-serif" font-size="14">Each step gives you a place to inspect, explain, or ask for help.</text>
+</svg>
