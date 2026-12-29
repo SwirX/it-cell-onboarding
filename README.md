@@ -46,3 +46,5 @@ The material works on Windows and Linux. Commands show both shell styles where t
 ## Keep learning
 
 Use the docs as a reference while working in real club projects. When instructions in a repository differ, follow that project's `README.md` and ask its maintainer. If you find a confusing step here, open an issue or suggest a small documentation change.
+
+Want to improve this field guide? Start with [Contributing](CONTRIBUTING.md).
