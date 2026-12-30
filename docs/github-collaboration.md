@@ -22,6 +22,8 @@ Check that the base is the project you want to update and the compare branch is 
 
 The pull request page becomes the shared review space. Read comments, make any requested update on the same branch, and push it so the pull request includes the new commit. The project maintainer decides when to merge.
 
+![A live pull request in the CMC guide repository, showing its title, base and compare branches, review area, and comments.](../assets/github-pull-request.jpg)
+
 Give the PR a short title and include:
 
 - What changed.
