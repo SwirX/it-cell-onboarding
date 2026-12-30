@@ -4,11 +4,17 @@
 
 Open the repository on GitHub and select **Fork**. Choose your account or organization and create the copy. The fork is your remote copy; your computer's clone is a separate local copy. Clone the fork URL shown by GitHub using the green **Code** menu, or use VS Code's **Git: Clone** command from the Command Palette.
 
+![The public CMC IT Cell field guide on GitHub. The Fork control is in the repository header.](../assets/cmc-repository-overview.jpg)
+
+This screenshot shows the guide you are reading. When you fork it, choose **your own account** as the destination; the repository owner cannot make another fork under the same account.
+
 Some organizations disable forking or use team-owned branches instead. Follow the repository's contribution instructions.
 
 ## Open a pull request
 
 After pushing your branch, open the repository on GitHub. The **Compare & pull request** prompt may appear; otherwise choose **Pull requests → New pull request**. Select the club repository as the base and your fork/branch as the compare source. Check the direction before creating it.
+
+GitHub checks that the base and compare branches differ before enabling **Create pull request**. For this guide, use `SwirX/it-cell-onboarding` as the base and your branch in your fork as the compare source. The screenshots can look a little different from your account or GitHub's current layout.
 
 Give the PR a short title and include:
 
