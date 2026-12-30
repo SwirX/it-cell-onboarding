@@ -32,6 +32,7 @@ This is a learning guide, not a checklist for proving you belong. Start with the
 | Git concepts | [Git fundamentals](docs/git-fundamentals.md) |
 | Day-to-day changes | [Git workflow](docs/git-workflow.md) |
 | Reviews and teamwork | [GitHub collaboration](docs/github-collaboration.md) |
+| GitHub screenshots | [Install Git, fork, and open a pull request](docs/installing-git.md) · [Fork and PR walkthrough](docs/github-collaboration.md) |
 | A repeatable way to investigate bugs | [Debugging methodology](docs/debugging-methodology.md) |
 | Worked example | [Original, refactored, corrected](examples/debugging/) |
 | Your turn | [Practice](practice/README.md) |

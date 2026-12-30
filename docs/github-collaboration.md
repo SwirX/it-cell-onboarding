@@ -16,6 +16,12 @@ After pushing your branch, open the repository on GitHub. The **Compare & pull r
 
 GitHub checks that the base and compare branches differ before enabling **Create pull request**. For this guide, use `SwirX/it-cell-onboarding` as the base and your branch in your fork as the compare source. The screenshots can look a little different from your account or GitHub's current layout.
 
+![The live CMC guide branch comparison on GitHub, with main as the base and the walkthrough branch as the comparison.](../assets/github-pr-compare.jpg)
+
+Check that the base is the project you want to update and the compare branch is yours. If the direction is reversed, switch the branches before continuing. Then select **Create pull request**, write a short title and description, and create it.
+
+The pull request page becomes the shared review space. Read comments, make any requested update on the same branch, and push it so the pull request includes the new commit. The project maintainer decides when to merge.
+
 Give the PR a short title and include:
 
 - What changed.
