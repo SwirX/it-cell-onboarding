@@ -2,7 +2,7 @@
 
 ## What you need
 
-Install Python 3.10+ and Git. VS Code is optional. During installation on Windows, choose the option to add Python to PATH if offered. Open a **new** terminal after installing so it sees updated PATH values.
+Install Python 3.10+ and Git. VS Code is optional. If Git is missing, follow [Install Git](installing-git.md). During Python installation on Windows, choose the option to add Python to PATH if offered. Open a **new** terminal after installing so it sees updated PATH values.
 
 Check the tools:
 

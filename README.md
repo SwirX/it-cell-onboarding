@@ -8,7 +8,7 @@ You do not need to arrive knowing everything. This guide helps you make small, r
 
 ## Start here
 
-1. Read [Getting started](docs/getting-started.md) and check Python and Git on your computer.
+1. Read [Getting started](docs/getting-started.md), then follow [Install Git](docs/installing-git.md) if you need it.
 2. Open [Git fundamentals](docs/git-fundamentals.md) for the mental model.
 3. Follow [Git workflow](docs/git-workflow.md) and [GitHub collaboration](docs/github-collaboration.md) when you make a team change.
 4. Work through [Debugging methodology](docs/debugging-methodology.md), then run the three [debugging examples](examples/debugging/).
@@ -28,9 +28,11 @@ This is a learning guide, not a checklist for proving you belong. Start with the
 | Area | Go to |
 | --- | --- |
 | First setup | [Getting started](docs/getting-started.md) |
+| Install Git | [Windows, Linux, and macOS steps](docs/installing-git.md) |
 | Git concepts | [Git fundamentals](docs/git-fundamentals.md) |
 | Day-to-day changes | [Git workflow](docs/git-workflow.md) |
 | Reviews and teamwork | [GitHub collaboration](docs/github-collaboration.md) |
+| GitHub screenshots | [Install Git, fork, and open a pull request](docs/installing-git.md) · [Fork and PR walkthrough](docs/github-collaboration.md) |
 | A repeatable way to investigate bugs | [Debugging methodology](docs/debugging-methodology.md) |
 | Worked example | [Original, refactored, corrected](examples/debugging/) |
 | Your turn | [Practice](practice/README.md) |
