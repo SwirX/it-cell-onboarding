@@ -7,7 +7,7 @@ PAUSE_END = 13
 
 def active_duration(readings: list[int], pause_start: int, pause_end: int) -> int:
     """Return elapsed active time after the 5-second start boundary."""
-    active = [second for second in readings if second >= 5 and not pause_start <= second < pause_end]
+    active = [second for second in readings if second > 5 and not pause_start <= second < pause_end]
     return max(active) - min(active) if active else 0
 
 
